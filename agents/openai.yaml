@@ -1,4 +1,4 @@
 interface:
-  display_name: "Codex and ChatGPT App Tools"
-  short_description: "Route and verify the complete current Codex/ChatGPT task, project, sidebar, worktree, automation, and app-tool surface."
-  default_prompt: "Use $codex-internal-tools-threads-plans-goals-skill when the request explicitly concerns Codex or ChatGPT tasks, projects, sidebar sections, terminals, reviews, worktrees, handoffs, artifacts, automations, environments, onboarding, voice, usage, plans, goals, or materially depends on prior task state. Inspect the active full tool schema first, choose the smallest exact native operation, resolve discoverable IDs internally, distinguish project assignment from cwd, handoff, and sidebar placement, avoid duplicate tasks, preserve user authority, and prove every mutation with native read-back before reporting it."
+  display_name: "Codex and ChatGPT App Operations"
+  short_description: "Manage chats, sections, worktrees, and unfinished work"
+  default_prompt: "Use $codex-internal-tools-threads-plans-goals-skill to manage the requested chats or app items with the current native tools and verify each outcome."
