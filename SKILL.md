@@ -1,11 +1,11 @@
 ---
 name: codex-internal-tools-threads-plans-goals-skill
-description: Manage Codex and ChatGPT chats, sidebar sections, projects, worktrees, artifacts, automations, and app panels through current native tools. Includes session organization, duplicate-chat consolidation, and authorized unfinished-chat closure. Use for app or session management, not ordinary implementation or Claude-to-Codex rescue forwarding.
+description: Manage Codex and ChatGPT chats, sidebar sections, projects, worktrees, artifacts, automations, and app panels through current native tools. Includes session organization, renaming, duplicate-chat consolidation, backlog draining, and authorized unfinished-chat closure. Use for app or session management, not ordinary implementation or Claude-to-Codex rescue forwarding.
 ---
 
 # Codex and ChatGPT App Operations
 
-This is the canonical workflow for app management, session organization, and unfinished-chat closure. `codex-session-organizer` and `close-incomplete-codex-sessions-skill` are compatibility entry points into the modes below; they do not maintain separate command recipes. `codex:codex-cli-runtime` remains the distinct Claude rescue adapter described under Runtime boundaries.
+This is the canonical workflow for app management, session organization, and unfinished-chat closure (superseding the retired `codex-session-organizer` and `close-incomplete-codex-sessions-skill` wrapper stubs). `codex:codex-cli-runtime` remains the distinct Claude rescue adapter described under Runtime boundaries.
 
 ## Start from the live contract
 
