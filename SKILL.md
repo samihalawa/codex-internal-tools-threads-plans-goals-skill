@@ -117,6 +117,8 @@ Important current contracts:
 
 Use the current `automation_update` union rather than hand-written directives. A thread heartbeat is the default for follow-ups; standalone cron work uses a project ID from `list_projects`. Inspect existing matching automation metadata first, preserve unspecified fields, and update rather than duplicate. Keep notification preferences in `notificationPolicy`; `failed_runs_only` mutes routine notifications and `null` unmutes. Quiet monitors notify on meaningful changes or required action. A scheduling request authorizes the requested cadence, not a faster one.
 
+For an explicitly requested immediate run, check for a supported native Run Now operation. The current `automation_update` contract handles registration, editing, viewing and deletion and rejects `mode: "run"`. If the current host exposes no supported immediate dispatch, read the saved prompt and its exact runbook, check for an overlapping run or owner, and execute the same authorized workflow manually while preserving the recurrence. Verify the result in its owning source and describe the execution as manual. Claim a native scheduler run only when the scheduler records its run ID.
+
 Use plan/goal helpers only when appropriate and exposed. Goal creation requires an explicit goal request; ordinary task work does not create a goal. Never mark it complete before the entire requested outcome is proven. These helpers are separate from app tools.
 
 ## Verification and closure
